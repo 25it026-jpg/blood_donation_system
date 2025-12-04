@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blood Donation Awareness</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #fafafa;
+        }
+        header {
+            background: #c62828;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            background: #b71c1c;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        section {
+            padding: 40px;
+            text-align: center;
+        }
+        .btn {
+            background: #c62828;
+            padding: 10px 20px;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        .info-box {
+            max-width: 800px;
+            margin: 20px auto;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+        }
+        footer {
+            background: #c62828;
+            color: white;
+            padding: 15px;
+            text-align: center;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Blood Donation Saves Lives</h1>
+        <p>Be a hero! Donate blood and save someone in need.</p>
+    </header>
+
+    <nav>
+        <a href="#why">Why Donate?</a>
+        <a href="#eligibility">Eligibility</a>
+        <a href="#register">Register</a>
+    </nav>
+
+    <section id="why">
+        <h2>Why Should You Donate Blood?</h2>
+        <div class="info-box">
+            <p>Every 2 seconds, someone in the world needs blood. One donation can save up to three lives. Donating blood is safe, simple, and helps ensure hospitals always have the supply they need.</p>
+        </div>
+    </section>
+
+    <section id="eligibility">
+        <h2>Who Can Donate?</h2>
+        <div class="info-box">
+            <ul style="text-align:left; max-width:600px; margin:auto;">
+                <li>Must be at least 18 years old.</li>
+                <li>Must weigh at least 50 kg.</li>
+                <li>Should be in good health.</li>
+                <li>No recent surgeries or major illnesses.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="register">
+        <h2>Register to Donate</h2>
+        <div class="info-box">
+            <p>Enter your name below and click register:</p>
+            <input type="text" id="username" placeholder="Your Name" style="padding:10px; width:60%; max-width:300px;">
+            <br><br>
+            <button class="btn" onclick="registerDonor()">Register</button>
+            <p id="message" style="margin-top:20px; font-weight:bold;"></p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Blood Donation Awareness Project</p>
+    </footer>
+
+    <script>
+        function registerDonor() {
+            const name = document.getElementById("username").value;
+            const message = document.getElementById("message");
+
+            if (name.trim() === "") {
+                message.textContent = "Please enter your name.";
+                message.style.color = "red";
+            } else {
+                message.textContent = "Thank you, " + name + "! You are successfully registered.";
+                message.style.color = "green";
+            }
+        }
+    </script>
+</body>
+</html>
